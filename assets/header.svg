@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FAFBFC"/><stop offset=".5" stop-color="#E4E8EC"/><stop offset="1" stop-color="#C9CFD6"/>
+    </linearGradient>
+    <linearGradient id="titlebar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F4F6F8"/><stop offset="1" stop-color="#C8CED5"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7FB6F2"/><stop offset="1" stop-color="#2F6FD0"/>
+    </linearGradient>
+    <linearGradient id="wheel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E2E6EA"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="360" rx="24" fill="#F3F5F7"/>
+
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif">
+    <text x="64" y="160" font-size="76" font-weight="800" letter-spacing="-2" fill="#1C2533">Daniel Hu</text>
+    <text x="68" y="206" font-size="24" fill="#55657A">Software and AI Engineer · Ohio State CSE, Dec 2026</text>
+    <text x="68" y="252" font-size="18" fill="#8A96A5">dwho.dev  ·  Columbus, OH</text>
+  </g>
+
+  <!-- iPod, now playing -->
+  <rect x="806" y="14" width="300" height="332" rx="30" fill="url(#body)" stroke="#BCC4CD"/>
+  <rect x="820" y="32" width="272" height="186" rx="8" fill="#2A3340"/>
+  <rect x="824" y="36" width="264" height="178" rx="5" fill="#FFFFFF"/>
+  <rect x="824" y="36" width="264" height="24" rx="5" fill="url(#titlebar)"/>
+  <line x1="824" y1="60" x2="1088" y2="60" stroke="#A9B2BC"/>
+  <g font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" fill="#1C2533">
+    <path d="M834 43 l8 5 -8 5z" fill="#3A4656"/>
+    <text x="956" y="53" font-size="13" font-weight="700" text-anchor="middle">Now Playing</text>
+    <rect x="1056" y="43" width="20" height="10" rx="2" fill="none" stroke="#3A4656" stroke-width="1.5"/>
+    <rect x="1076.5" y="46" width="2" height="4" fill="#3A4656"/>
+    <rect x="1058" y="45" width="10" height="6" fill="#4CC24A"/>
+
+    <text x="836" y="82" font-size="11" fill="#6B7787">3 of 11</text>
+    <text x="956" y="118" font-size="18" font-weight="700" text-anchor="middle">Reptilia</text>
+    <text x="956" y="140" font-size="14" text-anchor="middle" fill="#3A4656">The Strokes</text>
+    <text x="956" y="160" font-size="13" text-anchor="middle" fill="#6B7787">Room on Fire</text>
+
+    <rect x="840" y="180" width="232" height="9" rx="1" fill="#E3E7EB" stroke="#B9C1CA"/>
+    <rect x="840" y="180" width="100" height="9" rx="1" fill="url(#bar)">
+      <animate attributeName="width" values="0;232" dur="219s" repeatCount="indefinite"/>
+    </rect>
+    <text x="840" y="205" font-size="11" fill="#6B7787">1:34</text>
+    <text x="1072" y="205" font-size="11" text-anchor="end" fill="#6B7787">-2:05</text>
+
+    <circle cx="956" cy="282" r="58" fill="url(#wheel)" stroke="#C3CAD2"/>
+    <circle cx="956" cy="282" r="20" fill="url(#body)" stroke="#C3CAD2"/>
+    <text x="956" y="243" font-size="10" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#8A96A5">MENU</text>
+    <path d="M906 278 l-6 4 6 4z M900 278 l-6 4 6 4z" fill="#8A96A5"/>
+    <path d="M1006 278 l6 4 -6 4z M1012 278 l6 4 -6 4z" fill="#8A96A5"/>
+    <path d="M946 318 l6 4 -6 4z" fill="#8A96A5"/>
+    <rect x="955" y="318" width="2.5" height="8" fill="#8A96A5"/><rect x="960" y="318" width="2.5" height="8" fill="#8A96A5"/>
+  </g>
+</svg>
