@@ -45,7 +45,7 @@ Hey, I'm Daniel. I'm a CSE student at Ohio State (Statistics minor, graduating D
 
 ## Experience
 
-**Software Engineering Intern** · [Nationwide](https://www.nationwide.com) · Annuity and Retirement, Quality Corps
+**Software Engineering Intern** · [Nationwide](https://www.nationwide.com) · Nationwide Financial
 - Built 15+ features and 20+ REST endpoints for a module of an enterprise financial platform
 - Stack: Angular, PostgreSQL, REST
 
