@@ -35,17 +35,17 @@
     <rect x="1076.5" y="46" width="2" height="4" fill="#3A4656"/>
     <rect x="1058" y="45" width="10" height="6" fill="#4CC24A"/>
 
-    <text x="836" y="82" font-size="11" fill="#6B7787">3 of 11</text>
-    <text x="956" y="118" font-size="18" font-weight="700" text-anchor="middle">Reptilia</text>
-    <text x="956" y="140" font-size="14" text-anchor="middle" fill="#3A4656">The Strokes</text>
-    <text x="956" y="160" font-size="13" text-anchor="middle" fill="#6B7787">Room on Fire</text>
+    <text x="836" y="82" font-size="11" fill="#6B7787">3 of 12</text>
+    <text x="956" y="118" font-size="18" font-weight="700" text-anchor="middle">Sunday</text>
+    <text x="956" y="140" font-size="14" text-anchor="middle" fill="#3A4656">The Cranberries</text>
+    <text x="956" y="160" font-size="13" text-anchor="middle" fill="#6B7787">Everybody Else Is Doing It...</text>
 
     <rect x="840" y="180" width="232" height="9" rx="1" fill="#E3E7EB" stroke="#B9C1CA"/>
-    <rect x="840" y="180" width="100" height="9" rx="1" fill="url(#bar)">
-      <animate attributeName="width" values="0;232" dur="219s" repeatCount="indefinite"/>
+    <rect x="840" y="180" width="104" height="9" rx="1" fill="url(#bar)">
+      <animate attributeName="width" values="0;232" dur="210s" repeatCount="indefinite"/>
     </rect>
     <text x="840" y="205" font-size="11" fill="#6B7787">1:34</text>
-    <text x="1072" y="205" font-size="11" text-anchor="end" fill="#6B7787">-2:05</text>
+    <text x="1072" y="205" font-size="11" text-anchor="end" fill="#6B7787">-1:56</text>
 
     <circle cx="956" cy="282" r="58" fill="url(#wheel)" stroke="#C3CAD2"/>
     <circle cx="956" cy="282" r="20" fill="url(#body)" stroke="#C3CAD2"/>
