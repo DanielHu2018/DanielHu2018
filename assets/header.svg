@@ -50,8 +50,8 @@
     <circle cx="956" cy="282" r="58" fill="url(#wheel)" stroke="#C3CAD2"/>
     <circle cx="956" cy="282" r="20" fill="url(#body)" stroke="#C3CAD2"/>
     <text x="956" y="243" font-size="10" font-weight="700" letter-spacing="1" text-anchor="middle" fill="#8A96A5">MENU</text>
-    <path d="M906 278 l-6 4 6 4z M900 278 l-6 4 6 4z" fill="#8A96A5"/>
-    <path d="M1006 278 l6 4 -6 4z M1012 278 l6 4 -6 4z" fill="#8A96A5"/>
+    <path d="M924 278 l-6 4 6 4z M918 278 l-6 4 6 4z" fill="#8A96A5"/>
+    <path d="M988 278 l6 4 -6 4z M994 278 l6 4 -6 4z" fill="#8A96A5"/>
     <path d="M946 318 l6 4 -6 4z" fill="#8A96A5"/>
     <rect x="955" y="318" width="2.5" height="8" fill="#8A96A5"/><rect x="960" y="318" width="2.5" height="8" fill="#8A96A5"/>
   </g>
